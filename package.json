@@ -20,7 +20,7 @@
     "test:build:iife": "vitest run --dir test/build -c test/build/vitest.config.build.iife.ts --silent",
     "test:manual:browser": "rollup -c test/manual-testing/browser/rollup.config.mjs",
     "test:manual:node:server": "node test/manual-testing/node/server.js",
-    "test:manual:node:server:watch": "nodemon test/manual-testing/node/server.js",
+    "test:manual:node:server:watch": "node --watch test/manual-testing/node/server.js",
     "test:manual:node:verify": "node test/manual-testing/node/request.mjs",
     "test:watch": "vitest",
     "build": "rm -rf dist && npm run build:esm && npm run build:iife && npm run build:node && npm run dts:bundle && npm run test:build",
@@ -49,9 +49,8 @@
     "jsonld-signatures": "^11.6.0"
   },
   "devDependencies": {
-    "@commitlint/cli": "^18.2.0",
-    "@commitlint/config-conventional": "^18.1.0",
     "@eslint/js": "^10.0.1",
+    "@rollup/plugin-commonjs": "^29.1.2",
     "@rollup/plugin-json": "^6.0.0",
     "@rollup/plugin-node-resolve": "^15.1.0",
     "@rollup/plugin-terser": "^1.0.0",
@@ -66,7 +65,6 @@
     "husky": "^8.0.1",
     "jsdom": "^27.2.0",
     "node-fetch": "^3.3.2",
-    "nodemon": "^3.0.1",
     "rollup": "^4.3.0",
     "rollup-plugin-json": "^4.0.0",
     "rollup-plugin-livereload": "^2.0.0",

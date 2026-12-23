@@ -65,7 +65,7 @@
     "husky": "^8.0.1",
     "jsdom": "^27.2.0",
     "node-fetch": "^3.3.2",
-    "rollup": "^4.3.0",
+    "rollup": "^5.1.0",
     "rollup-plugin-json": "^4.0.0",
     "rollup-plugin-livereload": "^2.0.0",
     "rollup-plugin-node-globals": "github:blockchain-certificates/rollup-plugin-node-globals",
